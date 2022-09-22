@@ -5,8 +5,11 @@ obrázek test
 
 přidání dalšího komentáře 
 
-test formátů písma - **tučné ** , _kurzíva_ 
-test nadpisů - # velký , ## střední, ### malý 
+test formátů písma - **tučné písmo** , _kurzíva_ 
+test nadpisů - 
+# velký 
+## střední
+### malý 
 * test odrážek
 * test odrážek
 
